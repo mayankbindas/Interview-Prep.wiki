@@ -1,11 +1,11 @@
 Home
 
-Coding Resources
+* Coding Resources
 
-Curated List of Top 75 LeetCode Questions to Save Your Time
+* Curated List of Top 75 LeetCode Questions to Save Your Time
 
-Links to Get Started Coding (DS & Algo)
+* Links to Get Started Coding (DS & Algo)
 
-Noteworthy Youtube Channels
+* Noteworthy Youtube Channels
 
-Other Coding Resources
+* Other Coding Resources
