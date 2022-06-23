@@ -1,3 +1,14 @@
+Here are 5 books I think every software engineer should read in 2022! Of course, there are many more great books, but these are my top 5 recommendations!
+
+* Clean Code - [https://amzn.to/3nHNtAC](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbVc0N0t1emNoVkYyN2poRXlwMURDNHpIdE9MQXxBQ3Jtc0ttQlFsYmhkRVE1YzczZUJELXc4TnVDbURSQ1p1cFdPdV9yR01nbTZqVmFjRThUNjVQYXdRcW9FS29MSXZmUDBULVRhQ3FKUVRneDgtNFhCR2xlVF9kNF9CLVNQUUpZQXpjZURnQnhqNVMxQ082REgzcw&q=https%3A%2F%2Famzn.to%2F3nHNtAC&v=G0u419NcmOE)
+* Clean Architecture - [https://amzn.to/3kZ7UqR](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbHUxc1Y3SGNjVEh2NmRkblZFc0E3NG5sRk1lUXxBQ3Jtc0tuUWhEVGxlU0Z0TW5DblVmOHVhTGdNZVdOM0EwVzZvbWtiT3VMTFVlR0V0WlVIR0o4NTI3UFU0cmFZbWxLNVotWUVuRUxGLXQ2cUh3emlnUERwVjN1bExtNjRxNmtBVXJmNTU1VWRHOUFhb0VpQllzNA&q=https%3A%2F%2Famzn.to%2F3kZ7UqR&v=G0u419NcmOE)
+* The DevOps Handbook - [https://amzn.to/3Aw2uNo](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbTFtcFc0bU1ROV9aWnp4ME1mWW1vMENOUk90UXxBQ3Jtc0tuM0NORDJ3X2pMajNqMlJXYXFxZHFmOXBzeGZfSG5peXIyNmJZam5lNFNBczl2UjZWZ0piektUX3BMWktJaVRrLVZaSHFfM0lIZXliU3NqanluLUMwWjZlQXJzWVNyRFROUm1zd01XTUJuTnZrcDgtdw&q=https%3A%2F%2Famzn.to%2F3Aw2uNo&v=G0u419NcmOE)
+* Software Engineering at Google - [https://amzn.to/3rfJc8L](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbTUxS0Q5TmpOcncwR2pndG9WMF9Fams0QmlQUXxBQ3Jtc0tuazlYVzY4bVdLS3p3LU13NHdGU1JEcFVUa1cwaWdhMk1vZzh5Qm5sckExYWJHbk9xcVdxTTAzd2dUeWVJbGd5T01CUzRhU2FQM1I4N1hoSUtlTG5GSi1ZTERqbnROLTVjVVF2NDVkU0t5MjBSd0FGNA&q=https%3A%2F%2Famzn.to%2F3rfJc8L&v=G0u419NcmOE)
+* Understanding Distributed Systems - [https://amzn.to/3cjChr5](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbW9PdHJ6S1RPaUQ0MGJfTUJyZ2Q1aHhKZmNhZ3xBQ3Jtc0tuTHhfX25NNE9XZjd3cjBYOHBPdkJIWUZWTERCeklublR2Qk5MZlpCSkkwRlFaUXNUVnJXazlJbC1IdUNVRTFIYjFtcFllYzJtNElWWlo2OGpveGYzQ29DZ0NFcnRrc05KalRzRndXaVRLYU9OeGNGdw&q=https%3A%2F%2Famzn.to%2F3cjChr5&v=G0u419NcmOE)
+
+
+***
+
 * Web Scalability for Startup Engineers
 * System Design Interview – An insider's guide
 * Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems
