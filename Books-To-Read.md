@@ -11,6 +11,17 @@
 * Graph Databases: New Opportunities for Connected Data
 * Cassandra: The Definitive Guide: Distributed Data at Web Scale
 
+***
+
+
+👨‍💻 Data Structures & Algorithms
+
+* Computer Science Distilled - [https://amzn.to/39jYZ0S](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbWJXQ2tiSzNxQUMyb2ZYMHpabV9fdDByblprUXxBQ3Jtc0tuVklEWGFFLTZqa2U1dlpNZ3hiR0drSURHZVF0TTRWRW5aeVZvdVhvbUoxQlFMQ1NfOUJHV2EzWlJsc3FadE1tVmVJVjdEX0FyY3BBQ1Fvc2N4c1p3T0JIeWtFN3BTbWo3SEYyaGxacUhCN0d1a0ppOA&q=https%3A%2F%2Famzn.to%2F39jYZ0S&v=jvQKrtMVA4Y)
+* Grokking Algorithms - [https://amzn.to/2JcBrjS](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbjJxUFZ1ZG9HZnZqZWJpTDNXcGgtMmlpRmhBQXxBQ3Jtc0trazJYTlZ3YnBCcDhrTUlRMVZ2U3NZalR2MGxLQWg2aE02b3BtRmVoVlc0eUs1Ui1HaEVyU1ZjUGJ5ZzctM3NjVGNrQ1ZTZkN4cTdrallxNTBWOFdRUm1pcHpwY3NNNGZXV2JXZDNwcl9id0d4QWNtRQ&q=https%3A%2F%2Famzn.to%2F2JcBrjS&v=jvQKrtMVA4Y)
+* Introduction to Algorithms - [https://amzn.to/2V03JRb](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFI0cmRERkw3aWFzZEc2NUZmS0RSN2lyNmxpUXxBQ3Jtc0tuTXl4ODQyZ29zUnZWdmdOdUxxdVBzVUdpZUpEekZSLXpnSjRHUGl5UTdXRHVVR05FM0ljRnJTdUk2QzlDWlRzTlNpRjFhRWxyQmNrRi1CN1FLMEF0MS1GbWVXamxNdDBac05WaVFFTDcwT0FiOFdRbw&q=https%3A%2F%2Famzn.to%2F2V03JRb&v=jvQKrtMVA4Y)
+* Elements of Programming Interviews (Python) - [https://amzn.to/35XPQJw](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbndJbmdIZmdwTldyWVI2eHF3SEVicjZhLWhaZ3xBQ3Jtc0trUDFzUmdpYVhnTmhKWVJDNzRZSDZKMEFXQTBOMG9FZ1ZKOGw3WGp5aW50TGtxXzZUcjR4V0xTMk1reGV0cnBnYklDRHdWUmVnaGZ5T016Q2daLVJRRnRRdEdUQmFDREpDbG5WdC1XRWN6SXltV1lBZw&q=https%3A%2F%2Famzn.to%2F35XPQJw&v=jvQKrtMVA4Y)
+* Elements of Programming Interviews (Java) - [https://amzn.to/374W5KT](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa0wydFlHdzZ2enJxY3UxY2htcEs5ZTlvY0N2d3xBQ3Jtc0tuZC0zR1RvY3J1OFpVelE5cTh0WXJKZENEZ1RHOE9vS0I2NjZUa2h5T3BzcHFkU3FTVDI4Z3FVeUtyWWo1STFRbEwyQXIzRFZPeG5ZbDJMOWhLZkE0QTdJT0V2RDBvWGRqcHhnQ1piV0dWVlhKemtpRQ&q=https%3A%2F%2Famzn.to%2F374W5KT&v=jvQKrtMVA4Y)
+
 * Clean Code - [https://amzn.to/3nHNtAC](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbG95LUpRMUk1LW05R3Zyd2tpc05WdjNNMjlFd3xBQ3Jtc0ttWmROTk5IVHBVMngyTlZielpmeGJNZk1QWGJXUTBScXFQeVlseE4tQndUbFk3VWRkMkFJM05MWW9FWHlBMlpRbWQ3QXhrS3JZUEhONHRtX0Z0SVFMNm9zWU5vZFNBbjhOVTBDbVUwbXJUZ3M4c2JENA&q=https%3A%2F%2Famzn.to%2F3nHNtAC&v=jvQKrtMVA4Y)
 * Clean Architecture - [https://amzn.to/3kZ7UqR](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbk1pWGJMdGRqalNSSlFMN3JMUXBUMG5Cc3lEd3xBQ3Jtc0trMmdPS2tUTzl2eE9XdU9raVgzNDcwcnY5Wk1oTUdBdk51anJ4NzFNdkU3cVdYV2szQ1VmRnNlWHFUM3pJU2drRGpQWWpjR19BYU5PUjczbjFvMGV2N2ZUT0h1RTZsRGdibWNucHpUVEhKV1p1OVFGbw&q=https%3A%2F%2Famzn.to%2F3kZ7UqR&v=jvQKrtMVA4Y)
 * Refactoring - [https://amzn.to/377VXdM](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa3FjZGI4MjItSk5pNmZQUnYyWEN5VHVKbjRWQXxBQ3Jtc0ttLXFpOG5HRDlUUlFhcGZ2OHgzbTZqTFRsSzN1NWI5TUhVWEdsOW1nWURvZHNpV0w5RVc0aUhuZjZkNzdZem0wVW9xX2FMUHJ4YkNYOWhsWkx5R3lwTnBUZkVBQTgxdDJUV19rVXJ3VDFSVFdrQzM2Zw&q=https%3A%2F%2Famzn.to%2F377VXdM&v=jvQKrtMVA4Y)
@@ -26,6 +37,19 @@
 * Understanding Distributed Systems - [https://amzn.to/3cjChr5](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbDNvOGdsZEFZMDdVWklYdFpIUGNEVHB1QUFlUXxBQ3Jtc0trQ21nVEZoUWtHXzlqejZRcWp4UmFyb1dZLWtmX0hPYkhyZllFVkFXLTl3R3c3cGszNHdCNmlGU3FOV3pJNXNEVktzRGNjMW9kZHZDaHBGR3dINEpZeWRYZnpSekJrMUJHcDN2czNrSU83c1RSMGREdw&q=https%3A%2F%2Famzn.to%2F3cjChr5&v=jvQKrtMVA4Y)
 * Software Engineering at Google - [https://amzn.to/3rfJc8L](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbWhnUU92SzdKSEw2amlGdEhEekZ6dmdyV0NVQXxBQ3Jtc0trSmU0Nkx5WHJsLU5iR0F6RGxVN2lFQ0JZUVRNaU1CX0xiRnhjZXNRX3BEOWRtRncwSl82bVA3MnB4ZTAwQ29kVlQ4MzFZSENWdkFfTGM0Wm90NEhhMkJIT2JLSm5qdGpYblRZbEJKNUlmSnFMZF9wSQ&q=https%3A%2F%2Famzn.to%2F3rfJc8L&v=jvQKrtMVA4Y)
 * Building Microservices - [https://amzn.to/2UUPsFi](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbnhkRzRfdHB6QXlJUDRqUXU0ZGh0QnB2YXpBZ3xBQ3Jtc0ttcklqTHA5TFJTVnVCQzdQb1Z4VWlNMVNhWlBUcW4zSTg1VkwxeXk0MHlPNnN5NUNKNUVBNlpKdW0wSG5Zdnl0TWM2TUoweklEVFNwU2d5SUtkVW1pYVB1b0lxOFM0dkZ1S3hWRnhXdDFNX3BWWmVDdw&q=https%3A%2F%2Famzn.to%2F2UUPsFi&v=jvQKrtMVA4Y)
+
+📕 OTHER RECOMMENDATIONS
+
+* Algorithm Design Manual - [https://amzn.to/35ZXx1D](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa2I5bjdPa3g0eWxVMDhISGVlREVzSHFLeXhzUXxBQ3Jtc0tsUl9vNG1TYzRYYS1yNXd5aW1ib2k5amtBdVVXRmlTenhuMVNDbmVETkJ0QkxPYVpCNWJic2s5X0xIajFFNC1OX1hYT2dsQkhCU3BTYTV3ZVhKeEdxNGp5dWZTdmhTSFFKdklwUkdDYlUxaHM5WlQ1OA&q=https%3A%2F%2Famzn.to%2F35ZXx1D&v=FWmuxvOgh6Q)
+* Algorithms (4th Ed.) - [https://amzn.to/3m9c1kN](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbW82U2d2Q0k5SFd6blExZDFpeDd2eEg1U2Z6Z3xBQ3Jtc0tuTHR3bjZIbHVLVGU4SjJfYWh1ZWNZZ2VnX2NSOVBUeWpvSmwwSTRYdUd6a0VsS3ZrRmdKUk9GanBoUi04N3JIeXFiRW5jNWxJaEtYUnhOd05LYThrVV8yb0EyM0JzbXY4Q2ZxekZyeVVEbkljaXRjTQ&q=https%3A%2F%2Famzn.to%2F3m9c1kN&v=FWmuxvOgh6Q)
+
+📺 EXCELLENT FREE RESOURCES
+
+(Watch these in order - beginner to advanced)
+
+* Intro to Computer Science (by Ana Bell @ MIT) - [https://bit.ly/3oHCWpq](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqazNReWhXd2I0Yk90ZzBPWTZ5Qkh2Xy1tVEhQd3xBQ3Jtc0tucFBsc3pucElBX0d6Nkg3YmxYOHFfd2p1N0ZLdG1pdUxnaG4tbGZPLURpbFcxczdOZ0V0MjlDWU1LNHY2MHpCX2tHMEw5aUo1MGdhaGVWM2o1UlEzZEppZVAwMlo1N2dCM045SE12Wkh4R3VwUk51Zw&q=https%3A%2F%2Fbit.ly%2F3oHCWpq&v=FWmuxvOgh6Q)
+* Programming Abstractions (by Julie Zelenski @ Stanford) - [https://bit.ly/3n7WfIg](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbXloRF9jTVJYTXlRYk0ySnNkRnFWRU1xUmFKUXxBQ3Jtc0tuY1pXTFhlTGFWdDh1Q2VkUFoyUHJlamtMVVJBR1ROZkk4LW9uNEV1WjB5NWlOZV83UGlRN0ZlWEtvNERWRTNqNVpzUkRpaTV4LUhwOGltdVF6MDRLc3h5Tlk2VFV5QTJ4NFdncmZBMEw3WVcyeDlxQQ&q=https%3A%2F%2Fbit.ly%2F3n7WfIg&v=FWmuxvOgh6Q)
+* Introduction to Algorithms (by Erik Demaine @ MIT) - [https://bit.ly/2JWzd8J](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbksydUFhU0hleGo2SlJocjNKLXQ0SGMtQmpzQXxBQ3Jtc0trN1JFSEV0UDV1OEtBXzJTeFFoaklueXBZVlpxODRaWGxkMXRkYm9vbU9pcFJfOVpUMkRrTVVoNk9fWjJSclpNS2paSTdRSVRWQ2dkM2MwT19kQXpLVEh6b25nMEl6MkRBSFhlWUxEU3dNSnk0bVZpMA&q=https%3A%2F%2Fbit.ly%2F2JWzd8J&v=FWmuxvOgh6Q)
 
 # Articles/Books:
 * https://sre.google/books/
