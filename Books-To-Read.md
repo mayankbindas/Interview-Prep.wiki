@@ -1,3 +1,7 @@
+
+
+
+
 Here are 5 books I think every software engineer should read in 2022! Of course, there are many more great books, but these are my top 5 recommendations!
 
 * Clean Code - [https://amzn.to/3nHNtAC](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbVc0N0t1emNoVkYyN2poRXlwMURDNHpIdE9MQXxBQ3Jtc0ttQlFsYmhkRVE1YzczZUJELXc4TnVDbURSQ1p1cFdPdV9yR01nbTZqVmFjRThUNjVQYXdRcW9FS29MSXZmUDBULVRhQ3FKUVRneDgtNFhCR2xlVF9kNF9CLVNQUUpZQXpjZURnQnhqNVMxQ082REgzcw&q=https%3A%2F%2Famzn.to%2F3nHNtAC&v=G0u419NcmOE)
