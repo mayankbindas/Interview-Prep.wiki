@@ -1,9 +1,14 @@
 Top:
 System Design Interview – An insider's guide
+
 Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems
+
 Microservice Patterns and Best Practices: Explore patterns like CQRS and event sourcing to create scalable, maintainable, and testable microservices
+
 Understanding Distributed Systems: What every developer should know about large distributed applications
+
 Domain Driven Design
+
 Enterprise
 
 
